@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use SimVLA, please cite the paper."
+type: software
+title: "SimVLA: Zero-Shot Sim-to-Real VLA Learning for Mobile Manipulation"
+authors:
+  - family-names: Baik
+    given-names: Kyoungin
+  - family-names: Lee
+    given-names: Youngwoon
+version: 1.0.0
+url: https://kyounginbaik.github.io/simvla/
+repository-code: https://github.com/kyounginbaik/SimVLA
+license: BSD-3-Clause
+preferred-citation:
+  type: article
+  title: "SimVLA: Zero-Shot Sim-to-Real VLA Learning for Mobile Manipulation"
+  authors:
+    - family-names: Baik
+      given-names: Kyoungin
+    - family-names: Lee
+      given-names: Youngwoon
+  year: 2026
+  journal: "arXiv preprint arXiv:2610.11248"
+  url: https://arxiv.org/abs/2610.11248
